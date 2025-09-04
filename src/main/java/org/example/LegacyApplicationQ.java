@@ -4,9 +4,9 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class LegacyApplicationGC {
+public class LegacyApplicationQ {
     public static void main(String[] args) {
-        SpringApplication.run(LegacyApplicationGC.class, args);
+        SpringApplication.run(LegacyApplicationQ.class, args);
     }
 }
 
